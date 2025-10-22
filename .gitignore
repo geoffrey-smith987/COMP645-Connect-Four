@@ -1,0 +1,43 @@
+# Ignore compiled class files and build outputs
+bin/
+*.class
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# IntelliJ
+*.iml
+.idea/
+
+# VSCode
+.vscode/
+
+# Build directories
+target/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+
+# Other
+*.swp
+~$*
+
+# Ignore node modules if any
+node_modules/
+
+# Ignore Gradle and Maven wrappers and caches
+.gradle/
+.gradle
+build/
+
+# Keep README and source
+!README.md
+!src/
